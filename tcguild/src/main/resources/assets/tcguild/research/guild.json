@@ -1,0 +1,196 @@
+{
+  "entries": [
+    {
+      "key": "GUILD_FOUNDATIONS",
+      "name": "tcguild.research.GUILD_FOUNDATIONS.title",
+      "category": "GUILD",
+      "location": [
+        0,
+        0
+      ],
+      "icons": [
+        "tcguild:guild_seal"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_FOUNDATIONS.stage.1",
+          "required_knowledge": [
+            "OBSERVATION;AUROMANCY;1"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_FOUNDATIONS.stage.2",
+          "recipes": [
+            "tcguild:guild_seal",
+            "tcguild:cleansed_cloth"
+          ]
+        }
+      ],
+      "meta": [
+        "ROUND"
+      ]
+    },
+    {
+      "key": "GUILD_NOVICE",
+      "name": "tcguild.research.GUILD_NOVICE.title",
+      "category": "GUILD",
+      "location": [
+        2,
+        -1
+      ],
+      "icons": [
+        "tcguild:guild_novice_chest"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_NOVICE.stage.1",
+          "required_knowledge": [
+            "THEORY;AUROMANCY;1"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_NOVICE.stage.2",
+          "recipes": [
+            "tcguild:guild_novice_helm",
+            "tcguild:guild_novice_chest",
+            "tcguild:guild_novice_legs",
+            "tcguild:guild_novice_boots"
+          ]
+        }
+      ],
+      "parents": [
+        "GUILD_FOUNDATIONS"
+      ]
+    },
+    {
+      "key": "GUILD_ADEPT",
+      "name": "tcguild.research.GUILD_ADEPT.title",
+      "category": "GUILD",
+      "location": [
+        4,
+        -1
+      ],
+      "icons": [
+        "tcguild:guild_adept_chest"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_ADEPT.stage.1",
+          "required_knowledge": [
+            "THEORY;AUROMANCY;2"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_ADEPT.stage.2",
+          "recipes": [
+            "tcguild:guild_adept_helm",
+            "tcguild:guild_adept_chest",
+            "tcguild:guild_adept_legs",
+            "tcguild:guild_adept_boots"
+          ]
+        }
+      ],
+      "parents": [
+        "GUILD_NOVICE"
+      ]
+    },
+    {
+      "key": "GUILD_PURIFICATION",
+      "name": "tcguild.research.GUILD_PURIFICATION.title",
+      "category": "GUILD",
+      "location": [
+        2,
+        1
+      ],
+      "icons": [
+        "tcguild:scepter_cleansing"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_PURIFICATION.stage.1",
+          "required_knowledge": [
+            "OBSERVATION;AUROMANCY;2"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_PURIFICATION.stage.2",
+          "recipes": [
+            "tcguild:scepter_cleansing"
+          ]
+        }
+      ],
+      "parents": [
+        "GUILD_FOUNDATIONS"
+      ]
+    },
+    {
+      "key": "GUILD_PURIFICATION_GREATER",
+      "name": "tcguild.research.GUILD_PURIFICATION_GREATER.title",
+      "category": "GUILD",
+      "location": [
+        4,
+        1
+      ],
+      "icons": [
+        "tcguild:scepter_cleansing_greater"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_PURIFICATION_GREATER.stage.1",
+          "required_knowledge": [
+            "THEORY;AUROMANCY;2"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_PURIFICATION_GREATER.stage.2",
+          "recipes": [
+            "tcguild:scepter_cleansing_greater"
+          ]
+        }
+      ],
+      "parents": [
+        "GUILD_PURIFICATION"
+      ]
+    },
+    {
+      "key": "GUILD_ARCHMAGE",
+      "name": "tcguild.research.GUILD_ARCHMAGE.title",
+      "category": "GUILD",
+      "location": [
+        6,
+        0
+      ],
+      "icons": [
+        "tcguild:guild_archmage_chest"
+      ],
+      "stages": [
+        {
+          "text": "tcguild.research.GUILD_ARCHMAGE.stage.1",
+          "required_knowledge": [
+            "THEORY;AUROMANCY;3"
+          ],
+          "required_research": [
+            "GUILD_ADEPT",
+            "GUILD_PURIFICATION_GREATER"
+          ]
+        },
+        {
+          "text": "tcguild.research.GUILD_ARCHMAGE.stage.2",
+          "recipes": [
+            "tcguild:guild_archmage_helm",
+            "tcguild:guild_archmage_chest",
+            "tcguild:guild_archmage_legs",
+            "tcguild:guild_archmage_boots"
+          ]
+        }
+      ],
+      "parents": [
+        "GUILD_ADEPT",
+        "GUILD_PURIFICATION_GREATER"
+      ],
+      "meta": [
+        "SPIKY"
+      ]
+    }
+  ]
+}

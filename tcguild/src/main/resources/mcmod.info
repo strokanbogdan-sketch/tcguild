@@ -1,0 +1,9 @@
+[{
+  "modid": "tcguild",
+  "name": "Thaumcraft: White Mages Guild",
+  "description": "Гильдия Белых Магов: броня против искажения, скипетры очищения и новые исследования для Thaumcraft 6.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["You & Claude"],
+  "dependencies": ["thaumcraft", "baubles"]
+}]

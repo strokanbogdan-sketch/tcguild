@@ -1,0 +1,56 @@
+itemGroup.tcguild=Гильдия Белых Магов
+
+item.tcguild.guild_seal.name=Печать Гильдии
+item.tcguild.cleansed_cloth.name=Очищенная ткань
+item.tcguild.scepter_cleansing.name=Скипетр Очищения
+item.tcguild.scepter_cleansing_greater.name=Великий Скипетр Очищения
+
+item.tcguild.guild_novice_helm.name=Куколь Послушника
+item.tcguild.guild_novice_chest.name=Ряса Послушника
+item.tcguild.guild_novice_legs.name=Поножи Послушника
+item.tcguild.guild_novice_boots.name=Сапоги Послушника
+item.tcguild.guild_adept_helm.name=Куколь Адепта
+item.tcguild.guild_adept_chest.name=Ряса Адепта
+item.tcguild.guild_adept_legs.name=Поножи Адепта
+item.tcguild.guild_adept_boots.name=Сапоги Адепта
+item.tcguild.guild_archmage_helm.name=Венец Архимага
+item.tcguild.guild_archmage_chest.name=Мантия Архимага
+item.tcguild.guild_archmage_legs.name=Поножи Архимага
+item.tcguild.guild_archmage_boots.name=Сапоги Архимага
+
+tcguild.tooltip.absorb_piece=Поглощает %s%% искажения
+tcguild.tooltip.absorb_set=Полный комплект ранга: %s%%
+tcguild.tooltip.lore.novice=Первая ступень Гильдии. Серебро и чистая ткань держат порчу на расстоянии.
+tcguild.tooltip.lore.adept=Облачение тех, кто уже ходил по заражённым землям и вернулся.
+tcguild.tooltip.lore.archmage=Одежда хранителей. Искажение почти не находит в ней щелей.
+tcguild.tooltip.lore.scepter1=Исцеляет землю по крупицам, забирая порчу из самой ауры.
+tcguild.tooltip.lore.scepter2=Орудие старших очистителей. Один взмах возвращает жизнь целой поляне.
+tcguild.tooltip.purifier.area=Очищает область %sx%s
+tcguild.tooltip.purifier.cost=Расход: %s ед. заряда за столбец
+tcguild.tooltip.purifier.charge=Заряд: %s / %s
+
+tcguild.distortion.status=Искажение: %s%% (защита Гильдии: %s%%)
+tcguild.purify.nothing=Рядом нет заражённой земли.
+tcguild.purify.nocharge=Скипетр разряжен. Зарядите его видимостью.
+tcguild.purify.done=Очищено участков: %s
+
+tc.research_category.GUILD=Гильдия Белых Магов
+
+tcguild.research.GUILD_FOUNDATIONS.title=Основы Гильдии
+tcguild.research.GUILD_FOUNDATIONS.stage.1=Искажение расползается по миру из-за неосторожных магов, выпускающих аспекты без контроля. Гильдия Белых Магов существует, чтобы лечить мир и останавливать тех, кто его калечит. Чтобы понять их ремесло, внимательно изучите ауру вокруг себя.
+tcguild.research.GUILD_FOUNDATIONS.stage.2=Знаком Гильдии служит Печать: серебро для чистоты и янтарь для сохранения. Ткань, пропитанная Victus, Ordo и Praemunio, способна удерживать порчу. Её называют очищенной.
+tcguild.research.GUILD_NOVICE.title=Облачение Послушника
+tcguild.research.GUILD_NOVICE.stage.1=Послушники Гильдии носят одежды из очищенной ткани. Постарайтесь осмыслить, как именно ткань отталкивает искажение.
+tcguild.research.GUILD_NOVICE.stage.2=Полный комплект поглощает десятую часть искажения, которое вы впитываете в заражённых землях. Каждая деталь защищает по-своему: нагрудник больше всего, шлем и сапоги меньше.
+tcguild.research.GUILD_ADEPT.title=Облачение Адепта
+tcguild.research.GUILD_ADEPT.stage.1=Адепты усиливают рясы талумием и новыми слоями ткани через инфузию. Нужно глубже понять связь Ordo и Praemunio.
+tcguild.research.GUILD_ADEPT.stage.2=Комплект Адепта поглощает пятую часть искажения. Для инфузии требуется броня Послушника в качестве основы.
+tcguild.research.GUILD_PURIFICATION.title=Основы очищения
+tcguild.research.GUILD_PURIFICATION.stage.1=Заражённую землю можно вылечить, если вытянуть порчу из самой ауры. Изучите, как искажение влияет на окружающий мир.
+tcguild.research.GUILD_PURIFICATION.stage.2=Скипетр Очищения заряжается видимостью, как и прочие заряжаемые предметы. Каждое применение очищает ближайшие заражённые участки и забирает флюкс из ауры. Запущенные зоны приходится лечить несколько раз.
+tcguild.research.GUILD_PURIFICATION_GREATER.title=Великое Очищение
+tcguild.research.GUILD_PURIFICATION_GREATER.stage.1=Старшие очистители усиливают скипетры печатями и пустотным металлом. Для этого нужно осмыслить природу самой порчи.
+tcguild.research.GUILD_PURIFICATION_GREATER.stage.2=Великий Скипетр охватывает гораздо большую область и вмещает куда больше заряда, но и стоит заметно дороже.
+tcguild.research.GUILD_ARCHMAGE.title=Облачение Архимага
+tcguild.research.GUILD_ARCHMAGE.stage.1=Высшая ступень Гильдии. Архимаги владеют и защитой, и очищением, а их одежды создаются только из совершенных облачений Адепта. Здесь нужны глубокие знания.
+tcguild.research.GUILD_ARCHMAGE.stage.2=Полный комплект поглощает половину искажения. Для каждой детали нужны две Печати Гильдии и пустотный металл.

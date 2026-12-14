@@ -1,0 +1,56 @@
+itemGroup.tcguild=White Mages Guild
+
+item.tcguild.guild_seal.name=Guild Seal
+item.tcguild.cleansed_cloth.name=Cleansed Cloth
+item.tcguild.scepter_cleansing.name=Scepter of Cleansing
+item.tcguild.scepter_cleansing_greater.name=Greater Scepter of Cleansing
+
+item.tcguild.guild_novice_helm.name=Novice's Cowl
+item.tcguild.guild_novice_chest.name=Novice's Robe
+item.tcguild.guild_novice_legs.name=Novice's Leggings
+item.tcguild.guild_novice_boots.name=Novice's Boots
+item.tcguild.guild_adept_helm.name=Adept's Cowl
+item.tcguild.guild_adept_chest.name=Adept's Robe
+item.tcguild.guild_adept_legs.name=Adept's Leggings
+item.tcguild.guild_adept_boots.name=Adept's Boots
+item.tcguild.guild_archmage_helm.name=Archmage's Crown
+item.tcguild.guild_archmage_chest.name=Archmage's Mantle
+item.tcguild.guild_archmage_legs.name=Archmage's Leggings
+item.tcguild.guild_archmage_boots.name=Archmage's Boots
+
+tcguild.tooltip.absorb_piece=Absorbs %s%% of distortion
+tcguild.tooltip.absorb_set=Full set of this rank: %s%%
+tcguild.tooltip.lore.novice=The Guild's first step. Silver and clean cloth keep the taint at bay.
+tcguild.tooltip.lore.adept=Worn by those who walked tainted lands and returned.
+tcguild.tooltip.lore.archmage=Garb of the wardens. Distortion finds almost no gaps in it.
+tcguild.tooltip.lore.scepter1=Heals the land bit by bit, drawing the taint out of the aura itself.
+tcguild.tooltip.lore.scepter2=A tool of the senior cleansers. One sweep returns life to a whole glade.
+tcguild.tooltip.purifier.area=Cleanses a %sx%s area
+tcguild.tooltip.purifier.cost=Cost: %s charge per column
+tcguild.tooltip.purifier.charge=Charge: %s / %s
+
+tcguild.distortion.status=Distortion: %s%% (Guild protection: %s%%)
+tcguild.purify.nothing=There is no tainted land nearby.
+tcguild.purify.nocharge=The scepter is drained. Recharge it with vis.
+tcguild.purify.done=Columns cleansed: %s
+
+tc.research_category.GUILD=White Mages Guild
+
+tcguild.research.GUILD_FOUNDATIONS.title=Foundations of the Guild
+tcguild.research.GUILD_FOUNDATIONS.stage.1=Distortion spreads through the world because of careless mages who release aspects without control. The White Mages Guild exists to heal the world and stop those who wound it. To grasp their craft, study the aura around you.
+tcguild.research.GUILD_FOUNDATIONS.stage.2=The Guild's mark is the Seal: silver for purity and amber for preservation. Cloth steeped in Victus, Ordo and Praemunio can hold the taint back. It is called cleansed.
+tcguild.research.GUILD_NOVICE.title=Novice's Vestments
+tcguild.research.GUILD_NOVICE.stage.1=Guild novices wear robes of cleansed cloth. Try to understand how the cloth repels distortion.
+tcguild.research.GUILD_NOVICE.stage.2=A full set absorbs a tenth of the distortion you soak up in tainted lands. Each piece protects differently: the chest most, the helm and boots less.
+tcguild.research.GUILD_ADEPT.title=Adept's Vestments
+tcguild.research.GUILD_ADEPT.stage.1=Adepts reinforce their robes with thaumium and extra layers of cloth through infusion. You must understand the link between Ordo and Praemunio more deeply.
+tcguild.research.GUILD_ADEPT.stage.2=The Adept set absorbs a fifth of distortion. Infusion needs Novice armor as the base.
+tcguild.research.GUILD_PURIFICATION.title=Foundations of Cleansing
+tcguild.research.GUILD_PURIFICATION.stage.1=Tainted land can be healed by drawing the taint out of the aura itself. Study how distortion affects the world around you.
+tcguild.research.GUILD_PURIFICATION.stage.2=The Scepter of Cleansing is charged with vis like other rechargeable items. Each use cleanses nearby tainted spots and takes flux from the aura. Heavily tainted areas need repeated treatment.
+tcguild.research.GUILD_PURIFICATION_GREATER.title=Greater Cleansing
+tcguild.research.GUILD_PURIFICATION_GREATER.stage.1=Senior cleansers reinforce scepters with seals and void metal. You must grasp the nature of the taint itself.
+tcguild.research.GUILD_PURIFICATION_GREATER.stage.2=The Greater Scepter covers a much larger area and holds far more charge, but costs much more.
+tcguild.research.GUILD_ARCHMAGE.title=Archmage's Vestments
+tcguild.research.GUILD_ARCHMAGE.stage.1=The Guild's highest rank. Archmages master both protection and cleansing, and their garb is made only from perfected Adept vestments. Deep knowledge is required.
+tcguild.research.GUILD_ARCHMAGE.stage.2=A full set absorbs half of distortion. Each piece needs two Guild Seals and void metal.

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "tcguild:items/guild_novice_helm"
+  }
+}
